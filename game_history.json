@@ -31,6 +31,7 @@
     "024bfc6be5aa1fc0903f12dc",
     "024e2c5ea5a0a0bad26af1da",
     "0294098ad60857e03a9b31dc",
+    "02bc0c7d6b66a85f55d26ad4",
     "02ec9eeedf6e9acf789edafd",
     "02ed469f58a5d7ba51c0b492",
     "02f3b09b12f22c87f122a385",
@@ -100,6 +101,7 @@
     "07f6b879014b4eae10dfe215",
     "07fa66d68f3c4dea85d5d724",
     "07fbdd42460d76aaaeee6d5f",
+    "080e1a5d350f19bb8f82ab77",
     "0823ea4b5be659f34e23582e",
     "0826be522148089ba96f664a",
     "082f4b9eb2ee65acb639fcd3",
@@ -123,6 +125,7 @@
     "09d76e4461bb0dc811e886f9",
     "09f1fe76f47d74e9e9943da9",
     "0a0ed0e81c465d3131d04e90",
+    "0a14b4c7f3ccba6ca6b8137e",
     "0a3a46a803b8ba69c33ba99f",
     "0a44368e8a31fbcca19d4cd2",
     "0a68b0c7752760bf105a9122",
@@ -166,6 +169,7 @@
     "0c8b153ed6073fed3bea3714",
     "0c9f40d746a996db2b49cee1",
     "0cc54ee37671971601f59e0f",
+    "0cf02b6417dc1e47b1072e76",
     "0cf49b3820d3f244a28a8c08",
     "0cfa166d314fc7c9a0cb5f61",
     "0d0f0b0040708491715ab028",
@@ -494,6 +498,7 @@
     "28239b0e00f69320fa9cd583",
     "2831911787468adc5ba7cfdb",
     "2845e4482d079da20e218aeb",
+    "2846fe68aae223aef4f25daf",
     "285b0b0522b5caa25cd46d7b",
     "2865fd63d670f341f394e05d",
     "2884e42ade04bfd2c9d22b79",
@@ -646,7 +651,9 @@
     "36ab7cfb38716ee945d6b11a",
     "36d27614a945c363d0a11987",
     "36ea145389b4f6e5a061c7c4",
+    "36eb083d740e2d20fb1c6f95",
     "36f3e46e9599b0e2a94ef1f9",
+    "37250dc2cfa83110cfc5ce3b",
     "372a6da0d827fd4e78b73857",
     "372b1536a69738dfe27a9b58",
     "3740ec74e8026e182c90d723",
@@ -692,12 +699,14 @@
     "3a9f146c22203b50cd049c7d",
     "3aa1ef00dfcac48c7791b972",
     "3aa8f21c9ba4bd21a2b45c20",
+    "3ab007339b3382df3bebb2d8",
     "3abddd40210d9696d53a232c",
     "3ada6bdc3ed39579261ea293",
     "3af04df25001defe7f5a83ab",
     "3afcb416b07d6cd76a4dd517",
     "3afdc9b68dc51cfd518cd3f0",
     "3b02acbafc71ec484b8d8825",
+    "3b31cced159aaa95fe80f3c7",
     "3b359e848c94697f523aa01b",
     "3b3c35c377a22227c7d268f6",
     "3b5980b0b41079f7d7d8b852",
@@ -782,6 +791,7 @@
     "41d00354c3bbfb3dfa08c6ce",
     "41f9ea3d3ad0a34e087e352c",
     "4205832a23f0ac510c7dba31",
+    "4225fe6487a3b8366fb0e038",
     "425850b27dea926f0a3784d2",
     "42718f51d95e3a30972b130d",
     "427a11ab57de0654ccf9a434",
@@ -924,6 +934,7 @@
     "4eb292469c41f7f9ea6940c3",
     "4ec51f8df541a006dd46607a",
     "4ed3cefbb377c85eafc529e5",
+    "4ed4adb865d6cc7eb71bbcba",
     "4edeacb3fd43878e0696fd46",
     "4edf752381be6eac30833cf9",
     "4ee70f4469f17443b8d8970c",
@@ -963,6 +974,7 @@
     "50d2aad8ce5ad565aefc8c6a",
     "50dc9a3884c150a04bd51cf8",
     "50ec7864250097fcb55fc6ff",
+    "510b2ae3d16618a2d34033da",
     "510d7e17cb76cf1e3c5f9881",
     "511146ed8c4fe4fa0a08661e",
     "512c4065c65dbb455ac9f3d3",
@@ -1038,6 +1050,7 @@
     "581eed665181724df0ad6c59",
     "582e36368613f2beb58a3d13",
     "584ba62af27e82bc7d9e5cfd",
+    "584eddb7e11e3e4e141a9544",
     "5855f972889ea4d7951195e5",
     "58658685831e429724f9e7ea",
     "58762aa8b607b69017e5259c",
@@ -1061,6 +1074,7 @@
     "59ff6f0afb47205d2bded5d3",
     "5a08a8a35769b649f3ca997e",
     "5a0c6b6cac64242ab32c1f22",
+    "5a33e72a73a777f9dd4c3579",
     "5a591890d77312a271a96d5c",
     "5a5d848f19947185ee9466ab",
     "5a776fd571756903de233022",
@@ -1319,10 +1333,12 @@
     "6b701214e3c7f3a6728ff41b",
     "6b82b802ede9f21bcf3b139a",
     "6bca47d71370a603ba3852eb",
+    "6bca589bafff5774bfc481a7",
     "6c0ac0634b194d59361609e7",
     "6c170aa1440ae63a330c0c75",
     "6c19f76c944c0e9f1a58f7d4",
     "6c20c9ada8a1c602eac7b508",
+    "6c25bed9096ebcae46448ca0",
     "6c491f9512d7e5825b3d3c5c",
     "6c681837cc5ca466e51ff4dd",
     "6c6b7c901eac1bcc84a2672d",
@@ -1366,6 +1382,7 @@
     "6fa850aacdea3e8f2de634eb",
     "6fb4318c369d5015975ef159",
     "6fc2d61e22d900b48732dc07",
+    "6fd50dfd7f93fc95a9afe6ec",
     "70249402e2b900f909da4e33",
     "702e764eff67a1a1f243ae8b",
     "703ba67710ca72c763e882cb",
@@ -1499,6 +1516,7 @@
     "7b0d0ca42a0130da5a0a5ded",
     "7b127f973419fda147903a2b",
     "7b1afa419a767e88acf030ec",
+    "7b2628ac4a1fb11565267a60",
     "7b350da6fbc797533ec125fc",
     "7b47ed1a37033a0c7a7511cb",
     "7b74d727205c64d92c7de581",
@@ -1510,6 +1528,7 @@
     "7bd76d213bf15832227c73e3",
     "7bede96b2eb018439c64c9ed",
     "7bf029c543bca2f5246f9ee7",
+    "7c20d4c0bf4c59b280c18b5b",
     "7c2af00e0de3f1ac31dd433f",
     "7c699f0cff33ecaec634f7ce",
     "7c69e54f9a3abd6ccea1ec94",
@@ -1543,6 +1562,7 @@
     "7ee9421f1426f1a9400872ea",
     "7ee9f4c6529756fad359479d",
     "7eebca69e5b9cfcc07247718",
+    "7f14dde17d872c5e2a2ca8cf",
     "7f20a95702d195ef40fd933c",
     "7f39156bdba7f5d9ef46cb9f",
     "7f3dab6e91c99584081ce18d",
@@ -1579,10 +1599,12 @@
     "81a054906d66ab1633cf7e9f",
     "81a43676bfcd05f4629b8374",
     "81b1d34a83648d19569a5d09",
+    "81c3f1360f31e478bb77af22",
     "81ccc23a0893025824b251ac",
     "81dd34952f32617e880a38a0",
     "81ec3f414bf8b3ec512ac586",
     "81f8768635cd0fb4f1faa19c",
+    "82336b37b63503fab8c37c83",
     "8247e15d2064c0c008cfdf31",
     "8258e7f8262c8f3f9d394bf4",
     "8266549dc291f168bd93404a",
@@ -1598,6 +1620,7 @@
     "82eda617b294c5b8f70ab084",
     "82ef4773b4438ad1520fe8ef",
     "830fb63422e7aba63c825585",
+    "8324c7081be69cdd682cda64",
     "832c90f0c642ca6d8c6888a8",
     "833108b9e0c099beab4cc601",
     "837739c70fc0e6617c940614",
@@ -1718,6 +1741,7 @@
     "8ba0299bb4fb1246bf462a8a",
     "8bba5873f67bd883c5bf9fde",
     "8bbff69a984c3d50a03f8ec1",
+    "8bc1381c9f57b42d8dc6c01e",
     "8bc7d285efb1db306d80def7",
     "8bd18bbcb7780aa43ed35c5a",
     "8bda80fbfdac218611d0a816",
@@ -1877,6 +1901,7 @@
     "9a8f7e6a3d1523aa774a9830",
     "9a9d2a73ffaba5f9994f7fab",
     "9aa6982af2df4c635d464aec",
+    "9abe1eae7cdb33645971bff3",
     "9ac22fd2bb7be5d7aec573d8",
     "9adfd9ff53a77a39507ec05b",
     "9afa2c6deacbca50444ce02b",
@@ -2025,6 +2050,7 @@
     "a5ffaa63c2f8a87ca3091df4",
     "a613b72a05a443b756ad5f79",
     "a614f64bbf57bb0595582bb1",
+    "a628432c78f23fcc56787083",
     "a642379f4c16fa35bf7a6a99",
     "a6591416f07a4ab6ebbcd75d",
     "a66a06fbae2745a4c4988055",
@@ -2210,10 +2236,12 @@
     "b3e0bb76ad3d2d2861b22b42",
     "b3e62d9a7d74255f087a7b5c",
     "b3f12f67acdc9ff2f8ea5676",
+    "b3f794dca114fa0ae748236f",
     "b409f495a9a9088fb19d9183",
     "b41201c31c49099f0114d48d",
     "b4258c4c76a29c658f210a4e",
     "b4309b6539e2a664fcd4e40e",
+    "b438e5e4162981057aacbc52",
     "b45334137d474b8463f7d52a",
     "b4872084c4066e4bebe76c9c",
     "b48fa0cbd0f2e3373c9ab913",
@@ -2236,6 +2264,7 @@
     "b5eddbb51b05336501f9dc73",
     "b5ef651441b25ca3e2d275bc",
     "b5efe09e364094f33f82afba",
+    "b5f25d9e2f4f4ce7c9e53165",
     "b634f342328d75a758f9af63",
     "b64caa325bff62f5da471cc3",
     "b68ab3b51e83cfd18b8d37b6",
@@ -2348,6 +2377,7 @@
     "be95b854a7ed746f8ca26a00",
     "be98564f55149d392bb9df23",
     "bea9c758686104a20d4881c2",
+    "beacbd8d73cdc801fd47abcc",
     "bebe63264d6683b82770a32d",
     "bec94a441c9d7d8640d2b81a",
     "beca9fd48dd5974392219e1e",
@@ -2380,6 +2410,7 @@
     "c14abda7c778b177d07de17d",
     "c18ba30da257b605001e91eb",
     "c1b534262a6e6b253257fca9",
+    "c1b54f2c8d4822df62177028",
     "c1c407c9d496668c8b12270b",
     "c1c6a1b7b2d9ca409c83037d",
     "c1fdeb358a4fcc180447725b",
@@ -2441,6 +2472,7 @@
     "c693bc28b5309f25d0687f49",
     "c69c22c41e6ba63d33f5b555",
     "c6c2e357e9ff31c1ea3a1c15",
+    "c6c57d2e1f02d3ca2195810c",
     "c6cf3c57dea6b06c8aad184b",
     "c6f7071821c12899f84690de",
     "c6f8fb47da5d87cda70a78b7",
@@ -2506,6 +2538,7 @@
     "cbbb3ce86b4c008b14c9f3d2",
     "cbc2f3b05fb6ba31495631ed",
     "cbcbd2a20ce7290f667309b7",
+    "cbdf5c1937693383b15d8ad8",
     "cbe63fe2fd2e9773b226e939",
     "cbf78b8343f6fb8021a4425c",
     "cc0df55546c416fa5acf4345",
@@ -2954,6 +2987,7 @@
     "f0f6540909197459647dc3b7",
     "f120e90320652b0536bd3c7d",
     "f159b7fa3d9806ce79403186",
+    "f17ac1fdba9eb5d9c9931a91",
     "f1833ada0db7dce3efff85d9",
     "f1873b981fe15e79e9dbe1ea",
     "f18b0329d61bd61cbb66c060",
@@ -2998,6 +3032,7 @@
     "f4f9bae1e51a25977b1df9b6",
     "f508bab9b518c6f2823bcd2c",
     "f50a3399fdad1c7382dc1693",
+    "f52b60e30a19f1cf7a65dd0a",
     "f52cbb4e025dcec346eee240",
     "f5319394b78496f3ee743a00",
     "f53b6f9f387412618d05bb5c",
@@ -3020,6 +3055,7 @@
     "f6acba01efcfffa91b424f33",
     "f6b0f420eb2125aa8dc9ff53",
     "f6b9d2384c5767cf818215b2",
+    "f6c6b4663401b0560839bfdf",
     "f6e616d7b403021062964f9a",
     "f6ec895718fadccd6a5d781b",
     "f701ceed9b3d9c4408a83971",
@@ -3035,9 +3071,11 @@
     "f8ad15c69e08f52c6fc2d5bd",
     "f8d461448ceee38cebd9c57c",
     "f900194a1db3bd53af7d6c5f",
+    "f91abfc9907d4c531fee9d9d",
     "f92e7c6aab1a7b1537bdfc6e",
     "f92fb4a24bac5ed707502a88",
     "f937eb8acf16d71f9c9e690f",
+    "f9523b43f186398cbfeb1f6e",
     "f9644463fcd1cbb7088e60dd",
     "f9679e769de949fa40ebb911",
     "f9a7e94a6bc31ed9306c1780",
@@ -3068,8 +3106,10 @@
     "fb9b562d1b610912ebfc5ea6",
     "fbb32ad5b6be28d8e808184c",
     "fbb80bfb1fa3e1be5e08ecef",
+    "fbc2e746487c74bece3950fc",
     "fbc6067a5d8c8824245a2b16",
     "fbc9a197a8ce249e785677f4",
+    "fbddcb1db64d0113bd86e34d",
     "fbe9171795085ffb080d7a34",
     "fbed2a5e2a5b46cadc122ef6",
     "fbfaf154dff7138319c9b6ae",
@@ -3144,6 +3184,7 @@
     "01e461104aae032d2f7e",
     "02763fd11ea161627dc1",
     "0284c7f5e9679d0e0466",
+    "028603c8ad540be1a09b",
     "028bcdf25b56179f39a5",
     "029bf5bd07320c436c7d",
     "029f42eb171800575b86",
@@ -3330,6 +3371,7 @@
     "12f47abde32d5dab6e6f",
     "12f85c8cbad3d94d0b2e",
     "13127831bce4de0c0907",
+    "13ae29196e15ea915b71",
     "13aff187af860e5157ac",
     "13cc69e50f6ed25f0ba6",
     "13dee8774da869bb3281",
@@ -3389,6 +3431,7 @@
     "1867511a02bf9b209906",
     "18704ddd75b68a54f008",
     "18f200ebb9bba17acbee",
+    "190164fd2f39a95be121",
     "1915afbf291167c298da",
     "1915cb95ff4bf122f0bf",
     "192c766446a541d57950",
@@ -3542,6 +3585,7 @@
     "25a9370c3b9875898ee7",
     "25f28afc4cbfdcd03c12",
     "25f94f2094394a725eff",
+    "26081e2342a6ac5f3c68",
     "260c67a61cfa5888ac92",
     "2611e42043092999bc7d",
     "2622cc46dc5e8e9ec3c4",
@@ -3549,6 +3593,7 @@
     "264f53ebebb778e3db8a",
     "26b8fc913198239746ef",
     "26bcbb8fb8935936fc7d",
+    "26c38cacfa0d99d35f40",
     "26cb12e393645c4fb64d",
     "26e70954e4068ac803e0",
     "26fe6ad2906abd2ad370",
@@ -3618,6 +3663,7 @@
     "2caf9dd0f3572f617ad6",
     "2cb42c169d4a5c0c9900",
     "2ccd7d37e7f5f062f112",
+    "2cf8e95b81a90b5b693e",
     "2d08aa61857211c59d70",
     "2d28ea7cec505f91ac58",
     "2d4e81a67a9005a9c409",
@@ -3651,6 +3697,7 @@
     "301e08e1933452159abb",
     "303ed6a7dcbfbc53d334",
     "305a9943b99ffefee764",
+    "305cf1b7bbc540b09df3",
     "30bdc2a7d4095aeba752",
     "30d64b143235e0619e8a",
     "30df210963f43f1da284",
@@ -3758,6 +3805,7 @@
     "392097e0e5525d5d2bd1",
     "395b294ea7af0773ce20",
     "396f86458ca2fd1116aa",
+    "397355ccb12d8bf40f58",
     "39a10c274f361fcdfb4b",
     "39ba044e1355917e50bf",
     "39c4ad1d337328800057",
@@ -4012,6 +4060,7 @@
     "4ece4710acaea92a8f2e",
     "4ef0a3ef0a99b78107fb",
     "4f0bbdc816730f5246ab",
+    "4f1f3ba525b091f7b243",
     "4f6b3054b261a6aa081d",
     "4f867335f56ef69f3453",
     "4fa2b462309739523af0",
@@ -4025,6 +4074,8 @@
     "50092ea2bad0ea934569",
     "501aaf4bb655114d89a5",
     "501c8d305296a9974cd7",
+    "503250898e8b33e9c9a1",
+    "503251cf851554e1cf50",
     "507585f064b9ba72d5ba",
     "507ac82e59d842d0c396",
     "509722e8f6ad3ea86ecc",
@@ -4061,6 +4112,7 @@
     "531a6f94b47becbe0b17",
     "5327e11d631145327e10",
     "532bffe5e385c304cab0",
+    "535310e3228f14064535",
     "535a565f76b15e26f7ce",
     "537d1e6a6aac38efeab5",
     "5397f2d48efd7b9ed916",
@@ -4210,6 +4262,7 @@
     "5e86c4b835c5b47f6a28",
     "5e87110a73654f949e51",
     "5e8d0a5c27cc73969aec",
+    "5ea5d8604cdb77624d11",
     "5eac8b04389d6ac6e37a",
     "5eb39e1d966214416827",
     "5ebf8aa9b2107b12e9fa",
@@ -4339,6 +4392,7 @@
     "6948b35bc4dcd8a98aba",
     "694ff2e2c825fd08ceea",
     "695fa6b3591743fd452e",
+    "697a2a3f1951f51110db",
     "6994b7f7c2127af911da",
     "69b03e9b64a63b450915",
     "69dd939093a1e91b8d64",
@@ -4394,6 +4448,7 @@
     "6de3613ed542f462ae5a",
     "6dec96184d7aa2d81131",
     "6e10936c10256cab465a",
+    "6e272a8cea19b8a12343",
     "6e2dc5a73a3ef33ef9eb",
     "6e4658dca610542ce895",
     "6e507b82600459519e1f",
@@ -4458,6 +4513,7 @@
     "73099d5800efed2950ce",
     "7346291a09950325cc7e",
     "73472aa13f585cce5394",
+    "7348a5cbf1c93260d659",
     "7360f4cd905050428bf3",
     "73811bd74d05cc3f33e3",
     "7384b3e68e2f7607400e",
@@ -4551,6 +4607,7 @@
     "7a13a1b8e8293021fdc0",
     "7a1b6d5cd35190a9160d",
     "7a1f4f50054710b22be8",
+    "7a3616c7f400fce22598",
     "7a6cef657bf6d372ca43",
     "7aac9b5ff42e9e94e054",
     "7ad9bdbf800a8a604dc9",
@@ -4573,6 +4630,7 @@
     "7bd9c83fed00a7c35735",
     "7c10a89bf8df7d350bef",
     "7c12435c21d74ce5cb11",
+    "7c2d756780f670fab59e",
     "7c3061cf9bd177944ef0",
     "7c519727cfc2eb954826",
     "7c577e6480b9bd25f3a9",
@@ -4601,6 +4659,7 @@
     "7df89bc5288182dff672",
     "7e08dca7bdc4bac65de6",
     "7e2886755fa6918555dd",
+    "7e3cef2373e06c1e508b",
     "7e6ae284cb2ad514b656",
     "7e954dab1b09505c6507",
     "7f1a6d44ba3280749e63",
@@ -4621,6 +4680,7 @@
     "8040112b88ad13d34557",
     "805f4ad7f36ce225a716",
     "806fe8ae0988bd8a49b0",
+    "8075165d81bd6352384c",
     "808d92a9d23103731d73",
     "809dd51e4ac7077d5f93",
     "80ca65452e2689f7ed2f",
@@ -5036,6 +5096,7 @@
     "a1212c1ed89845ac3eaa",
     "a133e4c9a195d8e03828",
     "a144d70d1b17d16d7796",
+    "a167faf2962ecfa1f688",
     "a1868b72bfea083ce4b5",
     "a198aeb67f3ba50e1ad5",
     "a1d80035b1d40583efcc",
@@ -5094,6 +5155,7 @@
     "a5add0adddffea1469bc",
     "a5fb01796f2bd0dd69ac",
     "a61c3bcbeec1d2a74bad",
+    "a669866fcfbe01286fed",
     "a67a85b83a9c4bbfda31",
     "a685f831e69cc5624e43",
     "a68c98ddc1cd48709d11",
@@ -5130,6 +5192,7 @@
     "a911782553c59baab9b6",
     "a918a5c0f2e3e78bafba",
     "a9302b2224d5e2c6544b",
+    "a937a670ed319b810f31",
     "a9511293375eb9d9c19f",
     "a977e4719a37a7d03868",
     "a9b13708557ba9bc6eda",
@@ -5148,6 +5211,7 @@
     "aac1ed2fab093fd909b0",
     "aadc2246fc65fe987172",
     "aadd891c5416731263a1",
+    "aadfd7ae102f79d242bb",
     "aae0f214f8de990e71f6",
     "aaed31ff09e4541af508",
     "ab125992f799efae65a9",
@@ -5185,6 +5249,7 @@
     "ad77ac867a999ddf55ce",
     "ad7faaf450fa1381fc53",
     "ad9fc1ec0609d4556069",
+    "ada98b6e396f2a610c3d",
     "adab8bf0963137696bfa",
     "adadb55a0e713f2e5bee",
     "add47274fc3de88deb3f",
@@ -5258,6 +5323,7 @@
     "b39bbbdcd8d861c99447",
     "b3ad6f44e0a12a663d35",
     "b3cfda8aad6b8d737232",
+    "b3d5087a8e2a88b5d9a9",
     "b3d6e71ec0440bd85b2b",
     "b3e67a6c5ebf1070b7f1",
     "b3eb9f0c0d9be2b7f98a",
@@ -5287,6 +5353,7 @@
     "b5875b654a8a22dde587",
     "b5923f2bd02296a1c8af",
     "b5b4e149ebea4be3a5d6",
+    "b5c83c3f9c9957306e41",
     "b5d91ff97338dfce54f9",
     "b61b155f18eba031119c",
     "b61d6727d486aa9cf930",
@@ -5398,6 +5465,7 @@
     "be0cc1ae40a87f98eda5",
     "be28a3bb0437a4c0d2b6",
     "be3b5892742f333e7afe",
+    "be4acee5bbf031653c62",
     "be510ef4b580c0e2a674",
     "be545ca0858ad3f2b51d",
     "be5a0b1e4188415068ae",
@@ -5407,6 +5475,7 @@
     "bea09538524230c9a8ec",
     "beb9437f1c737ea10604",
     "bebe82e055db448a9b3c",
+    "bec5d989f3ce63ffd849",
     "bec6509857db71e96dbf",
     "becf4d82530f3c01b69a",
     "bee028913004195cb6db",
@@ -5469,6 +5538,7 @@
     "c433e4b07a433cdbacf1",
     "c434063319b270b1cdf2",
     "c4420bbd773782d08530",
+    "c4451e2710d2d54dddf5",
     "c44bfe66d535579899b1",
     "c46059a1a27a578c8bcd",
     "c48ace7160f4931bffe4",
@@ -5504,6 +5574,7 @@
     "c6be0faf6849610dbaba",
     "c6fa03af35219eafae0b",
     "c73b19ecb89a1e936349",
+    "c7453c747ecd6806becb",
     "c74b387fd135b91923de",
     "c761f0f248e23c7e61ac",
     "c76d0148a79ff90cdf2c",
@@ -5536,6 +5607,7 @@
     "c92b9dfe10a59b1a78b8",
     "c94b1cdbf3f4d96733b2",
     "c95f0e1d270c7978fcd5",
+    "c9647d8e6fdd33716f2a",
     "c9a66836fa06a97691b5",
     "c9c9825c8fc4e635ded4",
     "c9d24f10846aa4a93576",
@@ -5573,6 +5645,7 @@
     "ccf329b0f9f1460726fa",
     "cd261201b494eea95328",
     "cd32432fe74af21c6b23",
+    "cd43ec24a1f163aac7ea",
     "cd5ba6ab98570572ca37",
     "cd70295a0bdc0de6c04e",
     "cdaca4fb696dbcb5bcc2",
@@ -5591,6 +5664,7 @@
     "ce6b9c6953a0f29e8d4f",
     "ce7250691bd40112c8aa",
     "ce8099be649cb10b10dc",
+    "ce8da0ea6ddf70107d9e",
     "ceb6e727b602a87518ac",
     "cec265ef9231d936d757",
     "cec7817b2204a20d2d17",
@@ -5647,8 +5721,10 @@
     "d25c300a18fde93804a3",
     "d262b95c123c54df7fa3",
     "d264ca50d844e492375b",
+    "d2714b80af8d1090897a",
     "d2980b61d0cd75586209",
     "d2bdc857f7b2736deda4",
+    "d2cf5155b7bda250ef8f",
     "d2f55f6245e49df5c58e",
     "d311983694d18c622139",
     "d3318b07a32956d7d04c",
@@ -5924,6 +6000,7 @@
     "e74040f120f40874362e",
     "e75a3ebdc0c22a09f9e0",
     "e7750cf9b9c29cf0ced1",
+    "e7773cc60a3a8a1cab0c",
     "e78c2e494f7448944a89",
     "e7b35bcc123d2229fe47",
     "e7baa7764d771e9a9d87",
@@ -5960,6 +6037,7 @@
     "e9e35b737f952a7614a0",
     "e9f8e06fe8404ab87679",
     "ea009cd65abe69bd181d",
+    "ea03f3de38a0382d9d40",
     "ea0a87f7324694030bce",
     "ea331be3225ec5283d19",
     "ea3c743f10c7188aa364",
@@ -5978,6 +6056,7 @@
     "eb252cf9b59b52481435",
     "eb26b14374bc4ce917e2",
     "eb5d2a33977a6743ee99",
+    "eb708d9acc1c0cdc4f1c",
     "eb7e1a7bdbe8f4714621",
     "eb96cbe1833d5c4636d7",
     "eb99d71f7c149e9b90bf",
@@ -6202,6 +6281,7 @@
     "fcdaa924a8b4eb5b4ff5",
     "fcec28fd38180adbbb12",
     "fcf3df6eee26630fa250",
+    "fd03e5fe559e4b7df5b8",
     "fd315e75ba64ffe1480a",
     "fd43d135c597c96de4ac",
     "fd4e056a9138f6278f49",
@@ -127925,6 +128005,1566 @@
       "audience_exploration": 1.0,
       "audience_evidence": 0.0,
       "v6_selection_score": 0.63975
+    },
+    {
+      "signature": "b3f794dca114fa0ae748236f",
+      "video_sequence": 75,
+      "game": 1,
+      "family": "qd_hiragana_freeform_substitute",
+      "script": "hiragana",
+      "grammar": "freeform",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "におおおの",
+      "target": "にあおおの",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 5,
+        "grammar": "freeform",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABBBC",
+        "target_skeleton": "ABCCD",
+        "unique_ratio": 0.6,
+        "entropy": 0.8649735207179273,
+        "symmetry": 0.6,
+        "periodicity": 0.3333333333333333,
+        "transition_ratio": 0.5,
+        "diff_ratio": 0.2
+      },
+      "qd_cell": "hiragana|freeform|substitute|M|Ms|He",
+      "novelty_score": 0.24982,
+      "quality_score": 0.876,
+      "fatigue_score": 0.58497,
+      "coverage_score": 0.57735,
+      "selection_score": 0.6048,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.6048
+    },
+    {
+      "signature": "7c20d4c0bf4c59b280c18b5b",
+      "video_sequence": 75,
+      "game": 2,
+      "family": "qd_hiragana_palindrome_substitute",
+      "script": "hiragana",
+      "grammar": "palindrome",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "せせやせせ",
+      "target": "せせやせひ",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 5,
+        "grammar": "palindrome",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "AABAA",
+        "target_skeleton": "AABAC",
+        "unique_ratio": 0.4,
+        "entropy": 0.7219280948873623,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.5,
+        "diff_ratio": 0.2
+      },
+      "qd_cell": "hiragana|palindrome|substitute|M|Hs|Me",
+      "novelty_score": 0.20356,
+      "quality_score": 0.912,
+      "fatigue_score": 0.59031,
+      "coverage_score": 0.70711,
+      "selection_score": 0.62581,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62581
+    },
+    {
+      "signature": "7f14dde17d872c5e2a2ca8cf",
+      "video_sequence": 75,
+      "game": 3,
+      "family": "qd_digits_sandwich_confusable_substitute",
+      "script": "digits",
+      "grammar": "sandwich",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "050",
+      "target": "850",
+      "descriptor": {
+        "script": "digits",
+        "length": 3,
+        "grammar": "sandwich",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABA",
+        "target_skeleton": "ABC",
+        "unique_ratio": 0.6666666666666666,
+        "entropy": 0.9182958340544896,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.3333333333333333
+      },
+      "qd_cell": "digits|sandwich|confusable_substitute|S|Hs|He",
+      "novelty_score": 0.19306,
+      "quality_score": 0.93867,
+      "fatigue_score": 0.62011,
+      "coverage_score": 0.5,
+      "selection_score": 0.59796,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.59796
+    },
+    {
+      "signature": "beacbd8d73cdc801fd47abcc",
+      "video_sequence": 75,
+      "game": 4,
+      "family": "qd_digits_mirror_blocks_confusable_substitute",
+      "script": "digits",
+      "grammar": "mirror_blocks",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "1881",
+      "target": "1381",
+      "descriptor": {
+        "script": "digits",
+        "length": 4,
+        "grammar": "mirror_blocks",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABBA",
+        "target_skeleton": "ABCA",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "digits|mirror_blocks|confusable_substitute|M|Hs|He",
+      "novelty_score": 0.22501,
+      "quality_score": 0.932,
+      "fatigue_score": 0.59038,
+      "coverage_score": 0.5,
+      "selection_score": 0.59908,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.59908
+    },
+    {
+      "signature": "81c3f1360f31e478bb77af22",
+      "video_sequence": 75,
+      "game": 5,
+      "family": "qd_katakana_sandwich_substitute",
+      "script": "katakana",
+      "grammar": "sandwich",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "サモモサ",
+      "target": "サモモイ",
+      "descriptor": {
+        "script": "katakana",
+        "length": 4,
+        "grammar": "sandwich",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABBA",
+        "target_skeleton": "ABBC",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "katakana|sandwich|substitute|M|Hs|He",
+      "novelty_score": 0.20613,
+      "quality_score": 0.932,
+      "fatigue_score": 0.58393,
+      "coverage_score": 0.57735,
+      "selection_score": 0.60696,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.60696
+    },
+    {
+      "signature": "8324c7081be69cdd682cda64",
+      "video_sequence": 75,
+      "game": 6,
+      "family": "qd_hiragana_meta:wave+periodic:nested_confusable_substitute",
+      "script": "hiragana",
+      "grammar": "meta:wave+periodic:nested",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "れれてれれ",
+      "target": "れわてれれ",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 5,
+        "grammar": "meta:wave+periodic:nested",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "AABAA",
+        "target_skeleton": "ABCAA",
+        "unique_ratio": 0.4,
+        "entropy": 0.7219280948873623,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.5,
+        "diff_ratio": 0.2
+      },
+      "qd_cell": "hiragana|meta|confusable_substitute|M|Hs|Me",
+      "novelty_score": 0.21473,
+      "quality_score": 0.912,
+      "fatigue_score": 0.53392,
+      "coverage_score": 0.70711,
+      "selection_score": 0.61881,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.61881
+    },
+    {
+      "signature": "0a14b4c7f3ccba6ca6b8137e",
+      "video_sequence": 75,
+      "game": 7,
+      "family": "qd_katakana_mirror_blocks_confusable_substitute",
+      "script": "katakana",
+      "grammar": "mirror_blocks",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "セセセセ",
+      "target": "セセセモ",
+      "descriptor": {
+        "script": "katakana",
+        "length": 4,
+        "grammar": "mirror_blocks",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "AAAA",
+        "target_skeleton": "AAAB",
+        "unique_ratio": 0.25,
+        "entropy": 0.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.0,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "katakana|mirror_blocks|confusable_substitute|M|Hs|Le",
+      "novelty_score": 0.20226,
+      "quality_score": 0.932,
+      "fatigue_score": 0.59296,
+      "coverage_score": 0.57735,
+      "selection_score": 0.60336,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.60336
+    },
+    {
+      "signature": "a628432c78f23fcc56787083",
+      "video_sequence": 75,
+      "game": 8,
+      "family": "qd_kanji_meta:mirror_blocks+repeated_run:nested_substitute",
+      "script": "kanji",
+      "grammar": "meta:mirror_blocks+repeated_run:nested",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "王人人王",
+      "target": "王入人王",
+      "descriptor": {
+        "script": "kanji",
+        "length": 4,
+        "grammar": "meta:mirror_blocks+repeated_run:nested",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABBA",
+        "target_skeleton": "ABCA",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "kanji|meta|substitute|M|Hs|He",
+      "novelty_score": 0.21266,
+      "quality_score": 0.932,
+      "fatigue_score": 0.53497,
+      "coverage_score": 0.57735,
+      "selection_score": 0.60044,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.60044
+    },
+    {
+      "signature": "510b2ae3d16618a2d34033da",
+      "video_sequence": 75,
+      "game": 9,
+      "family": "qd_kanji_periodic_adjacent_swap",
+      "script": "kanji",
+      "grammar": "periodic",
+      "mutation": "adjacent_swap",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "大白大",
+      "target": "大大白",
+      "descriptor": {
+        "script": "kanji",
+        "length": 3,
+        "grammar": "periodic",
+        "mutation": "adjacent_swap",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABA",
+        "target_skeleton": "AAB",
+        "unique_ratio": 0.6666666666666666,
+        "entropy": 0.9182958340544896,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.6666666666666666
+      },
+      "qd_cell": "kanji|periodic|adjacent_swap|S|Hs|He",
+      "novelty_score": 0.21871,
+      "quality_score": 0.76893,
+      "fatigue_score": 0.63647,
+      "coverage_score": 0.70711,
+      "selection_score": 0.60067,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.60067
+    },
+    {
+      "signature": "5a33e72a73a777f9dd4c3579",
+      "video_sequence": 75,
+      "game": 10,
+      "family": "qd_katakana_mirror_blocks_confusable_substitute",
+      "script": "katakana",
+      "grammar": "mirror_blocks",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "ソチチソ",
+      "target": "ソチチン",
+      "descriptor": {
+        "script": "katakana",
+        "length": 4,
+        "grammar": "mirror_blocks",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABBA",
+        "target_skeleton": "ABBC",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "katakana|mirror_blocks|confusable_substitute|M|Hs|He",
+      "novelty_score": 0.22203,
+      "quality_score": 0.932,
+      "fatigue_score": 0.58891,
+      "coverage_score": 0.5,
+      "selection_score": 0.59957,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.59957
+    },
+    {
+      "signature": "c1b54f2c8d4822df62177028",
+      "video_sequence": 75,
+      "game": 11,
+      "family": "qd_katakana_alternating_substitute",
+      "script": "katakana",
+      "grammar": "alternating",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "レツレ",
+      "target": "ルツレ",
+      "descriptor": {
+        "script": "katakana",
+        "length": 3,
+        "grammar": "alternating",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABA",
+        "target_skeleton": "ABC",
+        "unique_ratio": 0.6666666666666666,
+        "entropy": 0.9182958340544896,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.3333333333333333
+      },
+      "qd_cell": "katakana|alternating|substitute|S|Hs|He",
+      "novelty_score": 0.20201,
+      "quality_score": 0.93867,
+      "fatigue_score": 0.62154,
+      "coverage_score": 0.5,
+      "selection_score": 0.59742,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.59742
+    },
+    {
+      "signature": "2846fe68aae223aef4f25daf",
+      "video_sequence": 75,
+      "game": 12,
+      "family": "qd_kanji_wave_adjacent_swap",
+      "script": "kanji",
+      "grammar": "wave",
+      "mutation": "adjacent_swap",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "大玉入玉大",
+      "target": "玉大入玉大",
+      "descriptor": {
+        "script": "kanji",
+        "length": 5,
+        "grammar": "wave",
+        "mutation": "adjacent_swap",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABCBA",
+        "target_skeleton": "ABCAB",
+        "unique_ratio": 0.6,
+        "entropy": 0.9602297178607612,
+        "symmetry": 1.0,
+        "periodicity": 0.6666666666666666,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.4
+      },
+      "qd_cell": "kanji|wave|adjacent_swap|M|Hs|He",
+      "novelty_score": 0.24242,
+      "quality_score": 0.832,
+      "fatigue_score": 0.61399,
+      "coverage_score": 0.57735,
+      "selection_score": 0.59657,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.59657
+    },
+    {
+      "signature": "3ab007339b3382df3bebb2d8",
+      "video_sequence": 75,
+      "game": 13,
+      "family": "qd_kanji_mirror_blocks_confusable_substitute",
+      "script": "kanji",
+      "grammar": "mirror_blocks",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "easy",
+      "filler": "烏犬犬烏",
+      "target": "烏犬犬鳥",
+      "descriptor": {
+        "script": "kanji",
+        "length": 4,
+        "grammar": "mirror_blocks",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "easy",
+        "skeleton": "ABBA",
+        "target_skeleton": "ABBC",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "kanji|mirror_blocks|confusable_substitute|M|Hs|He",
+      "novelty_score": 0.24146,
+      "quality_score": 0.932,
+      "fatigue_score": 0.586,
+      "coverage_score": 0.5,
+      "selection_score": 0.60595,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.60595
+    },
+    {
+      "signature": "cbdf5c1937693383b15d8ad8",
+      "video_sequence": 75,
+      "game": 14,
+      "family": "qd_digits_mirror_blocks_substitute",
+      "script": "digits",
+      "grammar": "mirror_blocks",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "552255",
+      "target": "652255",
+      "descriptor": {
+        "script": "digits",
+        "length": 6,
+        "grammar": "mirror_blocks",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "AABBAA",
+        "target_skeleton": "ABCCBB",
+        "unique_ratio": 0.3333333333333333,
+        "entropy": 0.9182958340544896,
+        "symmetry": 1.0,
+        "periodicity": 0.6,
+        "transition_ratio": 0.4,
+        "diff_ratio": 0.16666666666666666
+      },
+      "qd_cell": "digits|mirror_blocks|substitute|L|Hs|He",
+      "novelty_score": 0.23485,
+      "quality_score": 0.94838,
+      "fatigue_score": 0.60642,
+      "coverage_score": 0.57735,
+      "selection_score": 0.62275,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62275
+    },
+    {
+      "signature": "b438e5e4162981057aacbc52",
+      "video_sequence": 75,
+      "game": 15,
+      "family": "qd_kanji_repeated_run_span_rotate",
+      "script": "kanji",
+      "grammar": "repeated_run",
+      "mutation": "span_rotate",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "千千烏烏烏烏烏",
+      "target": "千千烏烏烏烏未",
+      "descriptor": {
+        "script": "kanji",
+        "length": 7,
+        "grammar": "repeated_run",
+        "mutation": "span_rotate",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "AABBBBB",
+        "target_skeleton": "AABBBBC",
+        "unique_ratio": 0.2857142857142857,
+        "entropy": 0.863120568566631,
+        "symmetry": 0.42857142857142855,
+        "periodicity": 0.25,
+        "transition_ratio": 0.16666666666666666,
+        "diff_ratio": 0.14285714285714285
+      },
+      "qd_cell": "kanji|repeated_run|span_rotate|L|Ms|He",
+      "novelty_score": 0.24191,
+      "quality_score": 0.86514,
+      "fatigue_score": 0.62607,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63195,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63195
+    },
+    {
+      "signature": "f91abfc9907d4c531fee9d9d",
+      "video_sequence": 75,
+      "game": 16,
+      "family": "qd_hiragana_palindrome_mirror_break",
+      "script": "hiragana",
+      "grammar": "palindrome",
+      "mutation": "mirror_break",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "へへれへへ",
+      "target": "あへれへへ",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 5,
+        "grammar": "palindrome",
+        "mutation": "mirror_break",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "AABAA",
+        "target_skeleton": "ABCBB",
+        "unique_ratio": 0.4,
+        "entropy": 0.7219280948873623,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.5,
+        "diff_ratio": 0.2
+      },
+      "qd_cell": "hiragana|palindrome|mirror_break|M|Hs|Me",
+      "novelty_score": 0.19876,
+      "quality_score": 0.98,
+      "fatigue_score": 0.62101,
+      "coverage_score": 0.70711,
+      "selection_score": 0.64142,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.64142
+    },
+    {
+      "signature": "c6c57d2e1f02d3ca2195810c",
+      "video_sequence": 75,
+      "game": 17,
+      "family": "qd_kanji_alternating_mirror_break",
+      "script": "kanji",
+      "grammar": "alternating",
+      "mutation": "mirror_break",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "土己土",
+      "target": "士己土",
+      "descriptor": {
+        "script": "kanji",
+        "length": 3,
+        "grammar": "alternating",
+        "mutation": "mirror_break",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABA",
+        "target_skeleton": "ABC",
+        "unique_ratio": 0.6666666666666666,
+        "entropy": 0.9182958340544896,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.3333333333333333
+      },
+      "qd_cell": "kanji|alternating|mirror_break|S|Hs|He",
+      "novelty_score": 0.24622,
+      "quality_score": 0.8581,
+      "fatigue_score": 0.64841,
+      "coverage_score": 0.70711,
+      "selection_score": 0.62819,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62819
+    },
+    {
+      "signature": "f52b60e30a19f1cf7a65dd0a",
+      "video_sequence": 75,
+      "game": 18,
+      "family": "qd_kanji_repeated_run_mirror_break+span_rotate",
+      "script": "kanji",
+      "grammar": "repeated_run",
+      "mutation": "mirror_break+span_rotate",
+      "mutation_depth": 2,
+      "difficulty": "medium",
+      "filler": "士士士士士白",
+      "target": "士土士士士白",
+      "descriptor": {
+        "script": "kanji",
+        "length": 6,
+        "grammar": "repeated_run",
+        "mutation": "mirror_break+span_rotate",
+        "mutation_depth": 2,
+        "difficulty": "medium",
+        "skeleton": "AAAAAB",
+        "target_skeleton": "ABAAAC",
+        "unique_ratio": 0.3333333333333333,
+        "entropy": 0.6500224216483541,
+        "symmetry": 0.6666666666666666,
+        "periodicity": 0.8,
+        "transition_ratio": 0.2,
+        "diff_ratio": 0.16666666666666666
+      },
+      "qd_cell": "kanji|repeated_run|chain2|L|Ms|Me",
+      "novelty_score": 0.23096,
+      "quality_score": 0.92038,
+      "fatigue_score": 0.61969,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63699,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63699
+    },
+    {
+      "signature": "b5f25d9e2f4f4ce7c9e53165",
+      "video_sequence": 75,
+      "game": 19,
+      "family": "qd_kanji_meta:alternating+mirror_blocks:splice_span_rotate",
+      "script": "kanji",
+      "grammar": "meta:alternating+mirror_blocks:splice",
+      "mutation": "span_rotate",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "入入入士",
+      "target": "人入入士",
+      "descriptor": {
+        "script": "kanji",
+        "length": 4,
+        "grammar": "meta:alternating+mirror_blocks:splice",
+        "mutation": "span_rotate",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "AAAB",
+        "target_skeleton": "ABBC",
+        "unique_ratio": 0.5,
+        "entropy": 0.8112781244591328,
+        "symmetry": 0.5,
+        "periodicity": 0.6666666666666666,
+        "transition_ratio": 0.3333333333333333,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "kanji|meta|span_rotate|M|Ms|He",
+      "novelty_score": 0.25893,
+      "quality_score": 0.91371,
+      "fatigue_score": 0.56882,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63666,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63666
+    },
+    {
+      "signature": "6fd50dfd7f93fc95a9afe6ec",
+      "video_sequence": 75,
+      "game": 20,
+      "family": "qd_digits_meta:periodic+repeated_run:nested_span_rotate",
+      "script": "digits",
+      "grammar": "meta:periodic+repeated_run:nested",
+      "mutation": "span_rotate",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "27772",
+      "target": "27774",
+      "descriptor": {
+        "script": "digits",
+        "length": 5,
+        "grammar": "meta:periodic+repeated_run:nested",
+        "mutation": "span_rotate",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABBBA",
+        "target_skeleton": "ABBBC",
+        "unique_ratio": 0.4,
+        "entropy": 0.9709505944546686,
+        "symmetry": 1.0,
+        "periodicity": 0.6666666666666666,
+        "transition_ratio": 0.5,
+        "diff_ratio": 0.2
+      },
+      "qd_cell": "digits|meta|span_rotate|M|Hs|He",
+      "novelty_score": 0.23822,
+      "quality_score": 0.98,
+      "fatigue_score": 0.56564,
+      "coverage_score": 0.70711,
+      "selection_score": 0.64269,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.64269
+    },
+    {
+      "signature": "fbddcb1db64d0113bd86e34d",
+      "video_sequence": 75,
+      "game": 21,
+      "family": "qd_katakana_mirror_blocks_adjacent_swap",
+      "script": "katakana",
+      "grammar": "mirror_blocks",
+      "mutation": "adjacent_swap",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "ニネララネニ",
+      "target": "ネニララネニ",
+      "descriptor": {
+        "script": "katakana",
+        "length": 6,
+        "grammar": "mirror_blocks",
+        "mutation": "adjacent_swap",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABCCBA",
+        "target_skeleton": "ABCCAB",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 0.3333333333333333,
+        "transition_ratio": 0.8,
+        "diff_ratio": 0.3333333333333333
+      },
+      "qd_cell": "katakana|mirror_blocks|adjacent_swap|L|Hs|He",
+      "novelty_score": 0.2608,
+      "quality_score": 0.89238,
+      "fatigue_score": 0.62847,
+      "coverage_score": 0.57735,
+      "selection_score": 0.62054,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62054
+    },
+    {
+      "signature": "37250dc2cfa83110cfc5ce3b",
+      "video_sequence": 75,
+      "game": 22,
+      "family": "qd_kanji_mirror_blocks_confusable_substitute",
+      "script": "kanji",
+      "grammar": "mirror_blocks",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "日烏玉玉烏日",
+      "target": "目烏玉玉烏日",
+      "descriptor": {
+        "script": "kanji",
+        "length": 6,
+        "grammar": "mirror_blocks",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABCCBA",
+        "target_skeleton": "ABCCBD",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 0.3333333333333333,
+        "transition_ratio": 0.8,
+        "diff_ratio": 0.16666666666666666
+      },
+      "qd_cell": "kanji|mirror_blocks|confusable_substitute|L|Hs|He",
+      "novelty_score": 0.22677,
+      "quality_score": 0.94838,
+      "fatigue_score": 0.60414,
+      "coverage_score": 0.57735,
+      "selection_score": 0.62205,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62205
+    },
+    {
+      "signature": "82336b37b63503fab8c37c83",
+      "video_sequence": 75,
+      "game": 23,
+      "family": "qd_hiragana_repeated_run_mirror_break",
+      "script": "hiragana",
+      "grammar": "repeated_run",
+      "mutation": "mirror_break",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "れほほほ",
+      "target": "れはほほ",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 4,
+        "grammar": "repeated_run",
+        "mutation": "mirror_break",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABBB",
+        "target_skeleton": "ABCC",
+        "unique_ratio": 0.5,
+        "entropy": 0.8112781244591328,
+        "symmetry": 0.5,
+        "periodicity": 0.5,
+        "transition_ratio": 0.3333333333333333,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "hiragana|repeated_run|mirror_break|M|Ms|He",
+      "novelty_score": 0.21611,
+      "quality_score": 0.91371,
+      "fatigue_score": 0.59482,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63016,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63016
+    },
+    {
+      "signature": "36eb083d740e2d20fb1c6f95",
+      "video_sequence": 75,
+      "game": 24,
+      "family": "qd_katakana_freeform_mirror_break",
+      "script": "katakana",
+      "grammar": "freeform",
+      "mutation": "mirror_break",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "エエヨネヘメ",
+      "target": "エエミネヘメ",
+      "descriptor": {
+        "script": "katakana",
+        "length": 6,
+        "grammar": "freeform",
+        "mutation": "mirror_break",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "AABCDE",
+        "target_skeleton": "AABCDE",
+        "unique_ratio": 0.8333333333333334,
+        "entropy": 0.9697238998682473,
+        "symmetry": 0.0,
+        "periodicity": 0.2,
+        "transition_ratio": 0.8,
+        "diff_ratio": 0.16666666666666666
+      },
+      "qd_cell": "katakana|freeform|mirror_break|L|Ls|He",
+      "novelty_score": 0.2354,
+      "quality_score": 0.85638,
+      "fatigue_score": 0.6338,
+      "coverage_score": 0.70711,
+      "selection_score": 0.62372,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62372
+    },
+    {
+      "signature": "9abe1eae7cdb33645971bff3",
+      "video_sequence": 75,
+      "game": 25,
+      "family": "qd_kanji_meta:freeform+repeated_run:nested_span_rotate",
+      "script": "kanji",
+      "grammar": "meta:freeform+repeated_run:nested",
+      "mutation": "span_rotate",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "已玉玉玉玉玉人",
+      "target": "已玉玉玉玉人人",
+      "descriptor": {
+        "script": "kanji",
+        "length": 7,
+        "grammar": "meta:freeform+repeated_run:nested",
+        "mutation": "span_rotate",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABBBBBC",
+        "target_skeleton": "ABBBBCC",
+        "unique_ratio": 0.42857142857142855,
+        "entropy": 0.72483409150576,
+        "symmetry": 0.7142857142857143,
+        "periodicity": 0.5,
+        "transition_ratio": 0.3333333333333333,
+        "diff_ratio": 0.14285714285714285
+      },
+      "qd_cell": "kanji|meta|span_rotate|L|Ms|Me",
+      "novelty_score": 0.24385,
+      "quality_score": 0.89943,
+      "fatigue_score": 0.58391,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63113,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63113
+    },
+    {
+      "signature": "0cf02b6417dc1e47b1072e76",
+      "video_sequence": 75,
+      "game": 26,
+      "family": "qd_digits_periodic_substitute",
+      "script": "digits",
+      "grammar": "periodic",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "4343434",
+      "target": "4343439",
+      "descriptor": {
+        "script": "digits",
+        "length": 7,
+        "grammar": "periodic",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABABABA",
+        "target_skeleton": "ABABABC",
+        "unique_ratio": 0.2857142857142857,
+        "entropy": 0.9852281360342515,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.14285714285714285
+      },
+      "qd_cell": "digits|periodic|substitute|L|Hs|He",
+      "novelty_score": 0.21584,
+      "quality_score": 0.90457,
+      "fatigue_score": 0.59433,
+      "coverage_score": 0.70711,
+      "selection_score": 0.62859,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62859
+    },
+    {
+      "signature": "584eddb7e11e3e4e141a9544",
+      "video_sequence": 75,
+      "game": 27,
+      "family": "qd_digits_sandwich_adjacent_swap",
+      "script": "digits",
+      "grammar": "sandwich",
+      "mutation": "adjacent_swap",
+      "mutation_depth": 1,
+      "difficulty": "medium",
+      "filler": "056510",
+      "target": "056501",
+      "descriptor": {
+        "script": "digits",
+        "length": 6,
+        "grammar": "sandwich",
+        "mutation": "adjacent_swap",
+        "mutation_depth": 1,
+        "difficulty": "medium",
+        "skeleton": "ABCBDA",
+        "target_skeleton": "ABCBAD",
+        "unique_ratio": 0.6666666666666666,
+        "entropy": 0.9591479170272447,
+        "symmetry": 0.3333333333333333,
+        "periodicity": 0.25,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.3333333333333333
+      },
+      "qd_cell": "digits|sandwich|adjacent_swap|L|Ls|He",
+      "novelty_score": 0.24922,
+      "quality_score": 0.84038,
+      "fatigue_score": 0.61843,
+      "coverage_score": 0.70711,
+      "selection_score": 0.62693,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.62693
+    },
+    {
+      "signature": "7b2628ac4a1fb11565267a60",
+      "video_sequence": 75,
+      "game": 28,
+      "family": "qd_kanji_alternating_mirror_break+adjacent_swap+confusable_substitute",
+      "script": "kanji",
+      "grammar": "alternating",
+      "mutation": "mirror_break+adjacent_swap+confusable_substitute",
+      "mutation_depth": 3,
+      "difficulty": "hard",
+      "filler": "鳥犬鳥犬鳥犬鳥犬",
+      "target": "鳥大鳥犬鳥犬大鳥",
+      "descriptor": {
+        "script": "kanji",
+        "length": 8,
+        "grammar": "alternating",
+        "mutation": "mirror_break+adjacent_swap+confusable_substitute",
+        "mutation_depth": 3,
+        "difficulty": "hard",
+        "skeleton": "ABABABAB",
+        "target_skeleton": "ABACACBA",
+        "unique_ratio": 0.25,
+        "entropy": 1.0,
+        "symmetry": 0.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.375
+      },
+      "qd_cell": "kanji|alternating|chain3|L|Ls|He",
+      "novelty_score": 0.23154,
+      "quality_score": 0.8818,
+      "fatigue_score": 0.68548,
+      "coverage_score": 0.70711,
+      "selection_score": 0.6363,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.6363
+    },
+    {
+      "signature": "4ed4adb865d6cc7eb71bbcba",
+      "video_sequence": 75,
+      "game": 29,
+      "family": "qd_katakana_sandwich_double_substitute",
+      "script": "katakana",
+      "grammar": "sandwich",
+      "mutation": "double_substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "ムイコモコイム",
+      "target": "サユコモコイム",
+      "descriptor": {
+        "script": "katakana",
+        "length": 7,
+        "grammar": "sandwich",
+        "mutation": "double_substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "ABCDCBA",
+        "target_skeleton": "ABCDCEF",
+        "unique_ratio": 0.5714285714285714,
+        "entropy": 0.9751060324573735,
+        "symmetry": 1.0,
+        "periodicity": 0.4,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.2857142857142857
+      },
+      "qd_cell": "katakana|sandwich|double_substitute|L|Hs|He",
+      "novelty_score": 0.26276,
+      "quality_score": 0.94751,
+      "fatigue_score": 0.65946,
+      "coverage_score": 1.0,
+      "selection_score": 0.71168,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.71168
+    },
+    {
+      "signature": "4225fe6487a3b8366fb0e038",
+      "video_sequence": 75,
+      "game": 30,
+      "family": "qd_kanji_palindrome_double_substitute",
+      "script": "kanji",
+      "grammar": "palindrome",
+      "mutation": "double_substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "日土土日",
+      "target": "鳥土土日",
+      "descriptor": {
+        "script": "kanji",
+        "length": 4,
+        "grammar": "palindrome",
+        "mutation": "double_substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "ABBA",
+        "target_skeleton": "ABBC",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "kanji|palindrome|double_substitute|M|Hs|He",
+      "novelty_score": 0.22138,
+      "quality_score": 0.9018,
+      "fatigue_score": 0.64094,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63294,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63294
+    },
+    {
+      "signature": "3b31cced159aaa95fe80f3c7",
+      "video_sequence": 75,
+      "game": 31,
+      "family": "qd_hiragana_periodic_substitute",
+      "script": "hiragana",
+      "grammar": "periodic",
+      "mutation": "substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "たむはたむはた",
+      "target": "たむはたむほた",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 7,
+        "grammar": "periodic",
+        "mutation": "substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "ABCABCA",
+        "target_skeleton": "ABCABDA",
+        "unique_ratio": 0.42857142857142855,
+        "entropy": 0.9821410328348752,
+        "symmetry": 0.42857142857142855,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.14285714285714285
+      },
+      "qd_cell": "hiragana|periodic|substitute|L|Ms|He",
+      "novelty_score": 0.24107,
+      "quality_score": 0.92694,
+      "fatigue_score": 0.59883,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63902,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63902
+    },
+    {
+      "signature": "6c25bed9096ebcae46448ca0",
+      "video_sequence": 75,
+      "game": 32,
+      "family": "qd_katakana_periodic_confusable_substitute",
+      "script": "katakana",
+      "grammar": "periodic",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "ラフラフラフラ",
+      "target": "ラフラツラフラ",
+      "descriptor": {
+        "script": "katakana",
+        "length": 7,
+        "grammar": "periodic",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "ABABABA",
+        "target_skeleton": "ABACABA",
+        "unique_ratio": 0.2857142857142857,
+        "entropy": 0.9852281360342515,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.14285714285714285
+      },
+      "qd_cell": "katakana|periodic|confusable_substitute|L|Hs|He",
+      "novelty_score": 0.22802,
+      "quality_score": 0.92694,
+      "fatigue_score": 0.59405,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63591,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63591
+    },
+    {
+      "signature": "080e1a5d350f19bb8f82ab77",
+      "video_sequence": 75,
+      "game": 33,
+      "family": "qd_hiragana_meta:mirror_blocks+periodic:nested_mirror_break+mirror_break+adjacent_swap",
+      "script": "hiragana",
+      "grammar": "meta:mirror_blocks+periodic:nested",
+      "mutation": "mirror_break+mirror_break+adjacent_swap",
+      "mutation_depth": 3,
+      "difficulty": "hard",
+      "filler": "たさせた",
+      "target": "きさせた",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 4,
+        "grammar": "meta:mirror_blocks+periodic:nested",
+        "mutation": "mirror_break+mirror_break+adjacent_swap",
+        "mutation_depth": 3,
+        "difficulty": "hard",
+        "skeleton": "ABCA",
+        "target_skeleton": "ABCD",
+        "unique_ratio": 0.75,
+        "entropy": 0.9463946303571862,
+        "symmetry": 0.5,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "hiragana|meta|chain3|M|Ms|He",
+      "novelty_score": 0.2549,
+      "quality_score": 0.9018,
+      "fatigue_score": 0.58765,
+      "coverage_score": 0.70711,
+      "selection_score": 0.6366,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.6366
+    },
+    {
+      "signature": "02bc0c7d6b66a85f55d26ad4",
+      "video_sequence": 75,
+      "game": 34,
+      "family": "qd_kanji_alternating_adjacent_swap+substitute+adjacent_swap",
+      "script": "kanji",
+      "grammar": "alternating",
+      "mutation": "adjacent_swap+substitute+adjacent_swap",
+      "mutation_depth": 3,
+      "difficulty": "hard",
+      "filler": "干白干白",
+      "target": "干白干自",
+      "descriptor": {
+        "script": "kanji",
+        "length": 4,
+        "grammar": "alternating",
+        "mutation": "adjacent_swap+substitute+adjacent_swap",
+        "mutation_depth": 3,
+        "difficulty": "hard",
+        "skeleton": "ABAB",
+        "target_skeleton": "ABAC",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 0.0,
+        "periodicity": 1.0,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "kanji|alternating|chain3|M|Ls|He",
+      "novelty_score": 0.23371,
+      "quality_score": 0.9018,
+      "fatigue_score": 0.62581,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63532,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63532
+    },
+    {
+      "signature": "8bc1381c9f57b42d8dc6c01e",
+      "video_sequence": 75,
+      "game": 35,
+      "family": "qd_hiragana_repeated_run_double_substitute",
+      "script": "hiragana",
+      "grammar": "repeated_run",
+      "mutation": "double_substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "もももももな",
+      "target": "ももひもるな",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 6,
+        "grammar": "repeated_run",
+        "mutation": "double_substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "AAAAAB",
+        "target_skeleton": "AABACD",
+        "unique_ratio": 0.3333333333333333,
+        "entropy": 0.6500224216483541,
+        "symmetry": 0.6666666666666666,
+        "periodicity": 0.8,
+        "transition_ratio": 0.2,
+        "diff_ratio": 0.3333333333333333
+      },
+      "qd_cell": "hiragana|repeated_run|double_substitute|L|Ms|Me",
+      "novelty_score": 0.23583,
+      "quality_score": 0.90047,
+      "fatigue_score": 0.64706,
+      "coverage_score": 0.70711,
+      "selection_score": 0.64079,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.64079
+    },
+    {
+      "signature": "f6c6b4663401b0560839bfdf",
+      "video_sequence": 75,
+      "game": 36,
+      "family": "qd_katakana_meta:wave+repeated_run:splice_double_substitute",
+      "script": "katakana",
+      "grammar": "meta:wave+repeated_run:splice",
+      "mutation": "double_substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "キイイイイイイホ",
+      "target": "キイイイシノイホ",
+      "descriptor": {
+        "script": "katakana",
+        "length": 8,
+        "grammar": "meta:wave+repeated_run:splice",
+        "mutation": "double_substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "ABBBBBBC",
+        "target_skeleton": "ABBBCDBE",
+        "unique_ratio": 0.375,
+        "entropy": 0.6695919455357793,
+        "symmetry": 0.75,
+        "periodicity": 0.4,
+        "transition_ratio": 0.2857142857142857,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "katakana|meta|double_substitute|L|Hs|Me",
+      "novelty_score": 0.2251,
+      "quality_score": 0.9138,
+      "fatigue_score": 0.63923,
+      "coverage_score": 1.0,
+      "selection_score": 0.68554,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.68554
+    },
+    {
+      "signature": "6bca589bafff5774bfc481a7",
+      "video_sequence": 75,
+      "game": 37,
+      "family": "qd_hiragana_palindrome_double_substitute",
+      "script": "hiragana",
+      "grammar": "palindrome",
+      "mutation": "double_substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "うしそしう",
+      "target": "うつそしふ",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 5,
+        "grammar": "palindrome",
+        "mutation": "double_substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "ABCBA",
+        "target_skeleton": "ABCDE",
+        "unique_ratio": 0.6,
+        "entropy": 0.9602297178607612,
+        "symmetry": 1.0,
+        "periodicity": 0.6666666666666666,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.4
+      },
+      "qd_cell": "hiragana|palindrome|double_substitute|M|Hs|He",
+      "novelty_score": 0.24613,
+      "quality_score": 0.8718,
+      "fatigue_score": 0.64156,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63489,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63489
+    },
+    {
+      "signature": "f9523b43f186398cbfeb1f6e",
+      "video_sequence": 75,
+      "game": 38,
+      "family": "qd_kanji_meta:palindrome+wave:interleave_substitute+substitute",
+      "script": "kanji",
+      "grammar": "meta:palindrome+wave:interleave",
+      "mutation": "substitute+substitute",
+      "mutation_depth": 2,
+      "difficulty": "hard",
+      "filler": "干日玉日干",
+      "target": "末日玉日干",
+      "descriptor": {
+        "script": "kanji",
+        "length": 5,
+        "grammar": "meta:palindrome+wave:interleave",
+        "mutation": "substitute+substitute",
+        "mutation_depth": 2,
+        "difficulty": "hard",
+        "skeleton": "ABCBA",
+        "target_skeleton": "ABCBD",
+        "unique_ratio": 0.6,
+        "entropy": 0.9602297178607612,
+        "symmetry": 1.0,
+        "periodicity": 0.6666666666666666,
+        "transition_ratio": 1.0,
+        "diff_ratio": 0.2
+      },
+      "qd_cell": "kanji|meta|chain2|M|Hs|He",
+      "novelty_score": 0.24549,
+      "quality_score": 0.939,
+      "fatigue_score": 0.56284,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63665,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63665
+    },
+    {
+      "signature": "f17ac1fdba9eb5d9c9931a91",
+      "video_sequence": 75,
+      "game": 39,
+      "family": "qd_hiragana_meta:alternating+wave:nested_confusable_substitute",
+      "script": "hiragana",
+      "grammar": "meta:alternating+wave:nested",
+      "mutation": "confusable_substitute",
+      "mutation_depth": 1,
+      "difficulty": "hard",
+      "filler": "たたはたろたた",
+      "target": "たたはたるたた",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 7,
+        "grammar": "meta:alternating+wave:nested",
+        "mutation": "confusable_substitute",
+        "mutation_depth": 1,
+        "difficulty": "hard",
+        "skeleton": "AABACAA",
+        "target_skeleton": "AABACAA",
+        "unique_ratio": 0.42857142857142855,
+        "entropy": 0.72483409150576,
+        "symmetry": 0.7142857142857143,
+        "periodicity": 0.6666666666666666,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.14285714285714285
+      },
+      "qd_cell": "hiragana|meta|confusable_substitute|L|Ms|Me",
+      "novelty_score": 0.25381,
+      "quality_score": 0.9218,
+      "fatigue_score": 0.55007,
+      "coverage_score": 0.70711,
+      "selection_score": 0.63608,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.63608
+    },
+    {
+      "signature": "fbc2e746487c74bece3950fc",
+      "video_sequence": 75,
+      "game": 40,
+      "family": "qd_hiragana_mirror_blocks_confusable_substitute+substitute+mirror_break",
+      "script": "hiragana",
+      "grammar": "mirror_blocks",
+      "mutation": "confusable_substitute+substitute+mirror_break",
+      "mutation_depth": 3,
+      "difficulty": "hard",
+      "filler": "かははか",
+      "target": "かはおか",
+      "descriptor": {
+        "script": "hiragana",
+        "length": 4,
+        "grammar": "mirror_blocks",
+        "mutation": "confusable_substitute+substitute+mirror_break",
+        "mutation_depth": 3,
+        "difficulty": "hard",
+        "skeleton": "ABBA",
+        "target_skeleton": "ABCA",
+        "unique_ratio": 0.5,
+        "entropy": 1.0,
+        "symmetry": 1.0,
+        "periodicity": 1.0,
+        "transition_ratio": 0.6666666666666666,
+        "diff_ratio": 0.25
+      },
+      "qd_cell": "hiragana|mirror_blocks|chain3|M|Hs|He",
+      "novelty_score": 0.26739,
+      "quality_score": 0.9018,
+      "fatigue_score": 0.63135,
+      "coverage_score": 0.70711,
+      "selection_score": 0.64926,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_selection_score": 0.64926
     }
   ],
   "used_palettes": [
@@ -177847,6 +179487,646 @@
         24
       ],
       "novelty": 0.0408
+    },
+    {
+      "signature": "190164fd2f39a95be121",
+      "video_sequence": 75,
+      "game": 1,
+      "theme": [
+        233,
+        72,
+        116
+      ],
+      "theme2": [
+        238,
+        228,
+        29
+      ],
+      "novelty": 0.0313
+    },
+    {
+      "signature": "26c38cacfa0d99d35f40",
+      "video_sequence": 75,
+      "game": 2,
+      "theme": [
+        29,
+        220,
+        52
+      ],
+      "theme2": [
+        70,
+        205,
+        222
+      ],
+      "novelty": 0.0561
+    },
+    {
+      "signature": "eb708d9acc1c0cdc4f1c",
+      "video_sequence": 75,
+      "game": 3,
+      "theme": [
+        186,
+        219,
+        44
+      ],
+      "theme2": [
+        51,
+        233,
+        171
+      ],
+      "novelty": 0.0347
+    },
+    {
+      "signature": "aadfd7ae102f79d242bb",
+      "video_sequence": 75,
+      "game": 4,
+      "theme": [
+        18,
+        147,
+        234
+      ],
+      "theme2": [
+        163,
+        65,
+        230
+      ],
+      "novelty": 0.0353
+    },
+    {
+      "signature": "5ea5d8604cdb77624d11",
+      "video_sequence": 75,
+      "game": 5,
+      "theme": [
+        248,
+        225,
+        75
+      ],
+      "theme2": [
+        54,
+        222,
+        104
+      ],
+      "novelty": 0.0427
+    },
+    {
+      "signature": "b3d5087a8e2a88b5d9a9",
+      "video_sequence": 75,
+      "game": 6,
+      "theme": [
+        252,
+        137,
+        66
+      ],
+      "theme2": [
+        118,
+        237,
+        81
+      ],
+      "novelty": 0.0416
+    },
+    {
+      "signature": "ea03f3de38a0382d9d40",
+      "video_sequence": 75,
+      "game": 7,
+      "theme": [
+        241,
+        166,
+        57
+      ],
+      "theme2": [
+        83,
+        225,
+        88
+      ],
+      "novelty": 0.0398
+    },
+    {
+      "signature": "13ae29196e15ea915b71",
+      "video_sequence": 75,
+      "game": 8,
+      "theme": [
+        74,
+        70,
+        235
+      ],
+      "theme2": [
+        223,
+        71,
+        211
+      ],
+      "novelty": 0.0287
+    },
+    {
+      "signature": "e7773cc60a3a8a1cab0c",
+      "video_sequence": 75,
+      "game": 9,
+      "theme": [
+        20,
+        247,
+        110
+      ],
+      "theme2": [
+        34,
+        61,
+        201
+      ],
+      "novelty": 0.0566
+    },
+    {
+      "signature": "6e272a8cea19b8a12343",
+      "video_sequence": 75,
+      "game": 10,
+      "theme": [
+        29,
+        245,
+        235
+      ],
+      "theme2": [
+        80,
+        28,
+        237
+      ],
+      "novelty": 0.0406
+    },
+    {
+      "signature": "305cf1b7bbc540b09df3",
+      "video_sequence": 75,
+      "game": 11,
+      "theme": [
+        241,
+        55,
+        149
+      ],
+      "theme2": [
+        224,
+        229,
+        29
+      ],
+      "novelty": 0.0388
+    },
+    {
+      "signature": "cd43ec24a1f163aac7ea",
+      "video_sequence": 75,
+      "game": 12,
+      "theme": [
+        252,
+        86,
+        26
+      ],
+      "theme2": [
+        144,
+        196,
+        39
+      ],
+      "novelty": 0.0513
+    },
+    {
+      "signature": "7e3cef2373e06c1e508b",
+      "video_sequence": 75,
+      "game": 13,
+      "theme": [
+        61,
+        30,
+        244
+      ],
+      "theme2": [
+        209,
+        66,
+        130
+      ],
+      "novelty": 0.0338
+    },
+    {
+      "signature": "503251cf851554e1cf50",
+      "video_sequence": 75,
+      "game": 14,
+      "theme": [
+        43,
+        71,
+        222
+      ],
+      "theme2": [
+        210,
+        32,
+        144
+      ],
+      "novelty": 0.0404
+    },
+    {
+      "signature": "d2cf5155b7bda250ef8f",
+      "video_sequence": 75,
+      "game": 15,
+      "theme": [
+        234,
+        130,
+        25
+      ],
+      "theme2": [
+        114,
+        239,
+        28
+      ],
+      "novelty": 0.0374
+    },
+    {
+      "signature": "7348a5cbf1c93260d659",
+      "video_sequence": 75,
+      "game": 16,
+      "theme": [
+        74,
+        246,
+        140
+      ],
+      "theme2": [
+        68,
+        104,
+        181
+      ],
+      "novelty": 0.046
+    },
+    {
+      "signature": "a167faf2962ecfa1f688",
+      "video_sequence": 75,
+      "game": 17,
+      "theme": [
+        57,
+        226,
+        88
+      ],
+      "theme2": [
+        46,
+        135,
+        180
+      ],
+      "novelty": 0.0527
+    },
+    {
+      "signature": "a669866fcfbe01286fed",
+      "video_sequence": 75,
+      "game": 18,
+      "theme": [
+        77,
+        226,
+        28
+      ],
+      "theme2": [
+        27,
+        178,
+        236
+      ],
+      "novelty": 0.0524
+    },
+    {
+      "signature": "be4acee5bbf031653c62",
+      "video_sequence": 75,
+      "game": 19,
+      "theme": [
+        247,
+        57,
+        75
+      ],
+      "theme2": [
+        189,
+        239,
+        74
+      ],
+      "novelty": 0.0366
+    },
+    {
+      "signature": "8075165d81bd6352384c",
+      "video_sequence": 75,
+      "game": 20,
+      "theme": [
+        240,
+        22,
+        234
+      ],
+      "theme2": [
+        231,
+        66,
+        75
+      ],
+      "novelty": 0.0569
+    },
+    {
+      "signature": "397355ccb12d8bf40f58",
+      "video_sequence": 75,
+      "game": 21,
+      "theme": [
+        86,
+        41,
+        242
+      ],
+      "theme2": [
+        179,
+        61,
+        154
+      ],
+      "novelty": 0.0555
+    },
+    {
+      "signature": "7a3616c7f400fce22598",
+      "video_sequence": 75,
+      "game": 22,
+      "theme": [
+        215,
+        221,
+        27
+      ],
+      "theme2": [
+        66,
+        234,
+        81
+      ],
+      "novelty": 0.0447
+    },
+    {
+      "signature": "697a2a3f1951f51110db",
+      "video_sequence": 75,
+      "game": 23,
+      "theme": [
+        30,
+        158,
+        222
+      ],
+      "theme2": [
+        100,
+        26,
+        212
+      ],
+      "novelty": 0.0393
+    },
+    {
+      "signature": "bec5d989f3ce63ffd849",
+      "video_sequence": 75,
+      "game": 24,
+      "theme": [
+        64,
+        158,
+        228
+      ],
+      "theme2": [
+        154,
+        20,
+        182
+      ],
+      "novelty": 0.0354
+    },
+    {
+      "signature": "535310e3228f14064535",
+      "video_sequence": 75,
+      "game": 25,
+      "theme": [
+        155,
+        64,
+        220
+      ],
+      "theme2": [
+        228,
+        83,
+        73
+      ],
+      "novelty": 0.0413
+    },
+    {
+      "signature": "d2714b80af8d1090897a",
+      "video_sequence": 75,
+      "game": 26,
+      "theme": [
+        30,
+        235,
+        101
+      ],
+      "theme2": [
+        72,
+        160,
+        224
+      ],
+      "novelty": 0.0504
+    },
+    {
+      "signature": "2cf8e95b81a90b5b693e",
+      "video_sequence": 75,
+      "game": 27,
+      "theme": [
+        111,
+        244,
+        61
+      ],
+      "theme2": [
+        44,
+        160,
+        178
+      ],
+      "novelty": 0.041
+    },
+    {
+      "signature": "4f1f3ba525b091f7b243",
+      "video_sequence": 75,
+      "game": 28,
+      "theme": [
+        235,
+        121,
+        71
+      ],
+      "theme2": [
+        141,
+        230,
+        85
+      ],
+      "novelty": 0.0383
+    },
+    {
+      "signature": "fd03e5fe559e4b7df5b8",
+      "video_sequence": 75,
+      "game": 29,
+      "theme": [
+        246,
+        70,
+        120
+      ],
+      "theme2": [
+        178,
+        155,
+        66
+      ],
+      "novelty": 0.0457
+    },
+    {
+      "signature": "7c2d756780f670fab59e",
+      "video_sequence": 75,
+      "game": 30,
+      "theme": [
+        249,
+        27,
+        132
+      ],
+      "theme2": [
+        181,
+        127,
+        49
+      ],
+      "novelty": 0.0432
+    },
+    {
+      "signature": "b5c83c3f9c9957306e41",
+      "video_sequence": 75,
+      "game": 31,
+      "theme": [
+        241,
+        130,
+        66
+      ],
+      "theme2": [
+        104,
+        193,
+        23
+      ],
+      "novelty": 0.0436
+    },
+    {
+      "signature": "c9647d8e6fdd33716f2a",
+      "video_sequence": 75,
+      "game": 32,
+      "theme": [
+        143,
+        239,
+        70
+      ],
+      "theme2": [
+        63,
+        172,
+        178
+      ],
+      "novelty": 0.0406
+    },
+    {
+      "signature": "a937a670ed319b810f31",
+      "video_sequence": 75,
+      "game": 33,
+      "theme": [
+        128,
+        63,
+        228
+      ],
+      "theme2": [
+        218,
+        81,
+        136
+      ],
+      "novelty": 0.0428
+    },
+    {
+      "signature": "028603c8ad540be1a09b",
+      "video_sequence": 75,
+      "game": 34,
+      "theme": [
+        28,
+        228,
+        212
+      ],
+      "theme2": [
+        72,
+        88,
+        189
+      ],
+      "novelty": 0.0563
+    },
+    {
+      "signature": "503250898e8b33e9c9a1",
+      "video_sequence": 75,
+      "game": 35,
+      "theme": [
+        88,
+        23,
+        228
+      ],
+      "theme2": [
+        177,
+        53,
+        78
+      ],
+      "novelty": 0.0394
+    },
+    {
+      "signature": "ada98b6e396f2a610c3d",
+      "video_sequence": 75,
+      "game": 36,
+      "theme": [
+        60,
+        224,
+        204
+      ],
+      "theme2": [
+        69,
+        41,
+        232
+      ],
+      "novelty": 0.0402
+    },
+    {
+      "signature": "26081e2342a6ac5f3c68",
+      "video_sequence": 75,
+      "game": 37,
+      "theme": [
+        18,
+        25,
+        239
+      ],
+      "theme2": [
+        239,
+        84,
+        162
+      ],
+      "novelty": 0.0423
+    },
+    {
+      "signature": "c4451e2710d2d54dddf5",
+      "video_sequence": 75,
+      "game": 38,
+      "theme": [
+        25,
+        242,
+        39
+      ],
+      "theme2": [
+        22,
+        152,
+        184
+      ],
+      "novelty": 0.0437
+    },
+    {
+      "signature": "ce8da0ea6ddf70107d9e",
+      "video_sequence": 75,
+      "game": 39,
+      "theme": [
+        233,
+        36,
+        244
+      ],
+      "theme2": [
+        207,
+        114,
+        35
+      ],
+      "novelty": 0.0424
+    },
+    {
+      "signature": "c7453c747ecd6806becb",
+      "video_sequence": 75,
+      "game": 40,
+      "theme": [
+        235,
+        222,
+        63
+      ],
+      "theme2": [
+        60,
+        188,
+        121
+      ],
+      "novelty": 0.0439
     }
   ],
   "qd_archive": {
@@ -177881,9 +180161,9 @@
       "last_video_sequence": 65
     },
     "digits|sandwich|confusable_substitute|S|Hs|He": {
-      "visits": 3,
+      "visits": 4,
       "best_score": 0.84137,
-      "last_video_sequence": 56
+      "last_video_sequence": 75
     },
     "hiragana|freeform|substitute|M|Ls|He": {
       "visits": 3,
@@ -178221,9 +180501,9 @@
       "last_video_sequence": 3
     },
     "hiragana|mirror_blocks|chain3|M|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.7702,
-      "last_video_sequence": 3
+      "last_video_sequence": 75
     },
     "katakana|meta|adjacent_swap|L|Hs|He": {
       "visits": 2,
@@ -178476,9 +180756,9 @@
       "last_video_sequence": 59
     },
     "kanji|mirror_blocks|confusable_substitute|M|Hs|He": {
-      "visits": 3,
+      "visits": 4,
       "best_score": 0.731,
-      "last_video_sequence": 53
+      "last_video_sequence": 75
     },
     "katakana|repeated_run|confusable_substitute|M|Ms|He": {
       "visits": 3,
@@ -179141,9 +181421,9 @@
       "last_video_sequence": 59
     },
     "hiragana|palindrome|substitute|M|Hs|Me": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.73199,
-      "last_video_sequence": 3
+      "last_video_sequence": 75
     },
     "digits|palindrome|substitute|L|Hs|He": {
       "visits": 2,
@@ -179251,9 +181531,9 @@
       "last_video_sequence": 65
     },
     "digits|mirror_blocks|confusable_substitute|M|Hs|He": {
-      "visits": 3,
+      "visits": 4,
       "best_score": 0.7065,
-      "last_video_sequence": 56
+      "last_video_sequence": 75
     },
     "hiragana|alternating|substitute|S|Hs|He": {
       "visits": 3,
@@ -179661,9 +181941,9 @@
       "last_video_sequence": 60
     },
     "katakana|alternating|substitute|S|Hs|He": {
-      "visits": 3,
+      "visits": 4,
       "best_score": 0.6967,
-      "last_video_sequence": 50
+      "last_video_sequence": 75
     },
     "hiragana|alternating|substitute|M|Hs|He": {
       "visits": 3,
@@ -180261,9 +182541,9 @@
       "last_video_sequence": 49
     },
     "katakana|mirror_blocks|confusable_substitute|M|Hs|Le": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.69469,
-      "last_video_sequence": 46
+      "last_video_sequence": 75
     },
     "kanji|mirror_blocks|adjacent_swap|M|Hs|Le": {
       "visits": 3,
@@ -180356,9 +182636,9 @@
       "last_video_sequence": 53
     },
     "digits|mirror_blocks|substitute|L|Hs|He": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.71066,
-      "last_video_sequence": 41
+      "last_video_sequence": 75
     },
     "digits|mirror_blocks|mirror_break|L|Hs|Le": {
       "visits": 1,
@@ -180366,9 +182646,9 @@
       "last_video_sequence": 9
     },
     "hiragana|periodic|substitute|L|Ms|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.70658,
-      "last_video_sequence": 9
+      "last_video_sequence": 75
     },
     "kanji|palindrome|mirror_break|L|Hs|He": {
       "visits": 2,
@@ -180461,14 +182741,14 @@
       "last_video_sequence": 64
     },
     "kanji|wave|adjacent_swap|M|Hs|He": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.68674,
-      "last_video_sequence": 44
+      "last_video_sequence": 75
     },
     "katakana|mirror_blocks|confusable_substitute|M|Hs|He": {
-      "visits": 3,
+      "visits": 4,
       "best_score": 0.68681,
-      "last_video_sequence": 50
+      "last_video_sequence": 75
     },
     "katakana|palindrome|confusable_substitute|M|Hs|Me": {
       "visits": 2,
@@ -180571,9 +182851,9 @@
       "last_video_sequence": 67
     },
     "kanji|meta|chain2|M|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.71621,
-      "last_video_sequence": 10
+      "last_video_sequence": 75
     },
     "digits|sandwich|confusable_substitute|L|Ms|He": {
       "visits": 2,
@@ -180756,9 +183036,9 @@
       "last_video_sequence": 45
     },
     "digits|sandwich|adjacent_swap|L|Ls|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.70489,
-      "last_video_sequence": 11
+      "last_video_sequence": 75
     },
     "katakana|wave|substitute|L|Ls|He": {
       "visits": 2,
@@ -180801,9 +183081,9 @@
       "last_video_sequence": 11
     },
     "kanji|palindrome|double_substitute|M|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.72031,
-      "last_video_sequence": 11
+      "last_video_sequence": 75
     },
     "kanji|meta|chain3|L|Hs|Me": {
       "visits": 1,
@@ -181056,9 +183336,9 @@
       "last_video_sequence": 70
     },
     "hiragana|freeform|substitute|M|Ms|He": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.69511,
-      "last_video_sequence": 51
+      "last_video_sequence": 75
     },
     "katakana|freeform|substitute|M|Ms|He": {
       "visits": 3,
@@ -181371,9 +183651,9 @@
       "last_video_sequence": 68
     },
     "katakana|mirror_blocks|adjacent_swap|L|Hs|He": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.697,
-      "last_video_sequence": 38
+      "last_video_sequence": 75
     },
     "kanji|freeform|confusable_substitute|M|Ls|He": {
       "visits": 2,
@@ -181666,9 +183946,9 @@
       "last_video_sequence": 48
     },
     "kanji|meta|substitute|M|Hs|He": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.6807,
-      "last_video_sequence": 44
+      "last_video_sequence": 75
     },
     "hiragana|wave|confusable_substitute|M|Ls|He": {
       "visits": 3,
@@ -181771,9 +184051,9 @@
       "last_video_sequence": 71
     },
     "kanji|mirror_blocks|confusable_substitute|L|Hs|He": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.70461,
-      "last_video_sequence": 45
+      "last_video_sequence": 75
     },
     "kanji|repeated_run|confusable_substitute|L|Ls|He": {
       "visits": 2,
@@ -182316,9 +184596,9 @@
       "last_video_sequence": 46
     },
     "katakana|sandwich|substitute|M|Hs|He": {
-      "visits": 2,
+      "visits": 3,
       "best_score": 0.70229,
-      "last_video_sequence": 38
+      "last_video_sequence": 75
     },
     "digits|meta|confusable_substitute|L|Ls|He": {
       "visits": 2,
@@ -182431,9 +184711,9 @@
       "last_video_sequence": 52
     },
     "hiragana|palindrome|double_substitute|M|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.70658,
-      "last_video_sequence": 19
+      "last_video_sequence": 75
     },
     "digits|sandwich|chain3|L|Hs|He": {
       "visits": 1,
@@ -182756,9 +185036,9 @@
       "last_video_sequence": 53
     },
     "hiragana|palindrome|mirror_break|M|Hs|Me": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.70711,
-      "last_video_sequence": 21
+      "last_video_sequence": 75
     },
     "kanji|meta|span_rotate|M|Hs|He": {
       "visits": 1,
@@ -182881,9 +185161,9 @@
       "last_video_sequence": 58
     },
     "kanji|periodic|adjacent_swap|S|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.65957,
-      "last_video_sequence": 22
+      "last_video_sequence": 75
     },
     "hiragana|meta|adjacent_swap|M|Hs|He": {
       "visits": 2,
@@ -183176,9 +185456,9 @@
       "last_video_sequence": 49
     },
     "katakana|periodic|confusable_substitute|L|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.69059,
-      "last_video_sequence": 23
+      "last_video_sequence": 75
     },
     "kanji|mirror_blocks|double_substitute|M|Hs|He": {
       "visits": 2,
@@ -183646,9 +185926,9 @@
       "last_video_sequence": 55
     },
     "katakana|freeform|mirror_break|L|Ls|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.68282,
-      "last_video_sequence": 26
+      "last_video_sequence": 75
     },
     "kanji|alternating|mirror_break|L|Hs|He": {
       "visits": 2,
@@ -183691,9 +185971,9 @@
       "last_video_sequence": 66
     },
     "digits|periodic|substitute|L|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.68182,
-      "last_video_sequence": 26
+      "last_video_sequence": 75
     },
     "hiragana|meta|confusable_substitute|L|Ms|He": {
       "visits": 2,
@@ -183736,9 +186016,9 @@
       "last_video_sequence": 60
     },
     "kanji|repeated_run|span_rotate|L|Ms|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.70028,
-      "last_video_sequence": 26
+      "last_video_sequence": 75
     },
     "kanji|alternating|chain2|M|Ls|He": {
       "visits": 1,
@@ -183871,9 +186151,9 @@
       "last_video_sequence": 55
     },
     "hiragana|meta|confusable_substitute|L|Ms|Me": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.69691,
-      "last_video_sequence": 27
+      "last_video_sequence": 75
     },
     "hiragana|sandwich|mirror_break|L|Ms|He": {
       "visits": 2,
@@ -184171,9 +186451,9 @@
       "last_video_sequence": 63
     },
     "kanji|repeated_run|chain2|L|Ms|Me": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.69633,
-      "last_video_sequence": 29
+      "last_video_sequence": 75
     },
     "kanji|repeated_run|substitute|L|Ls|He": {
       "visits": 2,
@@ -184216,9 +186496,9 @@
       "last_video_sequence": 64
     },
     "kanji|alternating|chain3|L|Ls|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.70588,
-      "last_video_sequence": 29
+      "last_video_sequence": 75
     },
     "kanji|repeated_run|chain2|M|Ms|He": {
       "visits": 1,
@@ -184461,9 +186741,9 @@
       "last_video_sequence": 31
     },
     "hiragana|repeated_run|mirror_break|M|Ms|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.68007,
-      "last_video_sequence": 31
+      "last_video_sequence": 75
     },
     "kanji|meta|double_substitute|M|Ls|He": {
       "visits": 1,
@@ -184716,9 +186996,9 @@
       "last_video_sequence": 64
     },
     "kanji|meta|span_rotate|M|Ms|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.67623,
-      "last_video_sequence": 33
+      "last_video_sequence": 75
     },
     "kanji|wave|mirror_break|S|Ls|He": {
       "visits": 1,
@@ -184781,9 +187061,9 @@
       "last_video_sequence": 33
     },
     "hiragana|repeated_run|double_substitute|L|Ms|Me": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.684,
-      "last_video_sequence": 33
+      "last_video_sequence": 75
     },
     "katakana|freeform|mirror_break|L|Ms|He": {
       "visits": 1,
@@ -185096,9 +187376,9 @@
       "last_video_sequence": 36
     },
     "digits|meta|span_rotate|M|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.66678,
-      "last_video_sequence": 36
+      "last_video_sequence": 75
     },
     "digits|repeated_run|chain2|S|Ls|He": {
       "visits": 1,
@@ -185581,9 +187861,9 @@
       "last_video_sequence": 40
     },
     "hiragana|meta|chain3|M|Ms|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.6655,
-      "last_video_sequence": 40
+      "last_video_sequence": 75
     },
     "digits|meta|chain3|M|Hs|Le": {
       "visits": 1,
@@ -185611,9 +187891,9 @@
       "last_video_sequence": 41
     },
     "kanji|alternating|mirror_break|S|Hs|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.66615,
-      "last_video_sequence": 41
+      "last_video_sequence": 75
     },
     "digits|meta|chain2|M|Hs|Me": {
       "visits": 2,
@@ -185626,9 +187906,9 @@
       "last_video_sequence": 41
     },
     "kanji|meta|span_rotate|L|Ms|Me": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.68265,
-      "last_video_sequence": 41
+      "last_video_sequence": 75
     },
     "digits|wave|chain2|M|Ls|He": {
       "visits": 1,
@@ -185916,9 +188196,9 @@
       "last_video_sequence": 45
     },
     "kanji|alternating|chain3|M|Ls|He": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.6581,
-      "last_video_sequence": 45
+      "last_video_sequence": 75
     },
     "kanji|sandwich|chain2|M|Hs|He": {
       "visits": 1,
@@ -186631,9 +188911,9 @@
       "last_video_sequence": 73
     },
     "hiragana|meta|confusable_substitute|M|Hs|Me": {
-      "visits": 1,
+      "visits": 2,
       "best_score": 0.66652,
-      "last_video_sequence": 74
+      "last_video_sequence": 75
     },
     "hiragana|freeform|chain3|L|Ms|He": {
       "visits": 1,
@@ -186644,62 +188924,19 @@
       "visits": 1,
       "best_score": 0.64508,
       "last_video_sequence": 74
+    },
+    "katakana|sandwich|double_substitute|L|Hs|He": {
+      "visits": 1,
+      "best_score": 0.71168,
+      "last_video_sequence": 75
+    },
+    "katakana|meta|double_substitute|L|Hs|Me": {
+      "visits": 1,
+      "best_score": 0.68554,
+      "last_video_sequence": 75
     }
   },
   "recent_video_profiles": [
-    {
-      "video_sequence": 25,
-      "scripts": {
-        "hiragana": 7,
-        "katakana": 13,
-        "kanji": 8,
-        "digits": 12
-      },
-      "grammars": {
-        "alternating": 3,
-        "freeform": 4,
-        "repeated_run": 7,
-        "periodic": 6,
-        "mirror_blocks": 2,
-        "palindrome": 6,
-        "meta": 7,
-        "sandwich": 2,
-        "wave": 3
-      },
-      "mutations": {
-        "substitute": 6,
-        "confusable_substitute": 6,
-        "adjacent_swap": 6,
-        "chain2": 8,
-        "span_rotate": 3,
-        "mirror_break": 4,
-        "double_substitute": 5,
-        "chain3": 2
-      },
-      "lengths": {
-        "3": 6,
-        "5": 7,
-        "2": 1,
-        "4": 11,
-        "6": 6,
-        "7": 4,
-        "8": 5
-      },
-      "avg_novelty": 0.253,
-      "avg_quality": 0.9056,
-      "audience_model": {
-        "model": "audience-learning-v6",
-        "version": 6,
-        "learned_videos": 0,
-        "tracked_videos": 25,
-        "feature_count": 0,
-        "thumbnail_feature_count": 0,
-        "global_reward_mean": 0.5,
-        "global_evidence": 0.0
-      },
-      "audience_weight": 0.04,
-      "exploration_weight": 0.075
-    },
     {
       "video_sequence": 26,
       "scripts": {
@@ -189269,16 +191506,68 @@
       },
       "audience_weight": 0.04,
       "exploration_weight": 0.075
+    },
+    {
+      "video_sequence": 75,
+      "scripts": {
+        "hiragana": 11,
+        "digits": 6,
+        "katakana": 9,
+        "kanji": 14
+      },
+      "grammars": {
+        "freeform": 2,
+        "palindrome": 4,
+        "sandwich": 4,
+        "mirror_blocks": 8,
+        "meta": 9,
+        "periodic": 4,
+        "alternating": 4,
+        "wave": 1,
+        "repeated_run": 4
+      },
+      "mutations": {
+        "substitute": 8,
+        "confusable_substitute": 9,
+        "adjacent_swap": 4,
+        "span_rotate": 4,
+        "mirror_break": 4,
+        "chain2": 2,
+        "chain3": 4,
+        "double_substitute": 5
+      },
+      "lengths": {
+        "5": 8,
+        "3": 4,
+        "4": 12,
+        "6": 7,
+        "7": 7,
+        "8": 2
+      },
+      "avg_novelty": 0.232,
+      "avg_quality": 0.9082,
+      "audience_model": {
+        "model": "audience-learning-v6",
+        "version": 6,
+        "learned_videos": 0,
+        "tracked_videos": 75,
+        "feature_count": 0,
+        "thumbnail_feature_count": 0,
+        "global_reward_mean": 0.5,
+        "global_evidence": 0.0
+      },
+      "audience_weight": 0.04,
+      "exploration_weight": 0.075
     }
   ],
-  "last_video_sequence": 74,
-  "total_unique_games": 3120,
-  "qd_cells_visited": 1759,
+  "last_video_sequence": 75,
+  "total_unique_games": 3160,
+  "qd_cells_visited": 1761,
   "audience_model": {
     "model": "audience-learning-v6",
     "version": 6,
     "learned_videos": 0,
-    "tracked_videos": 74,
+    "tracked_videos": 75,
     "feature_count": 0,
     "thumbnail_feature_count": 0,
     "global_reward_mean": 0.5,
