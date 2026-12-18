@@ -79,6 +79,7 @@
     "e3090597d623bdd90eb65123",
     "ea89ad6feab94283382b9c1c",
     "f024c388b714f6c22cee1991",
+    "f2307de8f6038201d3698cbc",
     "f25877d73670917b918bfe54",
     "f2ddfb4e1262e0e39cd015c4",
     "f4193bf8e47d85e576186c60",
@@ -144,6 +145,7 @@
     "af914943e6a5d7bef1f8",
     "afe88e8095e07d033529",
     "b49c9c0e6d4318d046ba",
+    "b96fe639a495467b5d55",
     "b9f0fdbb85d090c35598",
     "b9fb86eab5a7b5f9fbb6",
     "bab983999010e2fe683d",
@@ -1333,6 +1335,20 @@
       "audience_exploration": 1.0,
       "audience_evidence": 0.0,
       "v6_score": 0.33271
+    },
+    {
+      "signature": "f2307de8f6038201d3698cbc",
+      "video_sequence": 80,
+      "puzzle_signature": "d68549f5dae783f6b9b23d43",
+      "grammar": "mirror_blocks",
+      "mutation": "double_substitute",
+      "layout": 0,
+      "headline": 3,
+      "score": 0.26945,
+      "audience_predicted": 0.5,
+      "audience_exploration": 1.0,
+      "audience_evidence": 0.0,
+      "v6_score": 0.33512
     }
   ],
   "used_palettes": [
@@ -2995,15 +3011,29 @@
         240
       ],
       "novelty": 0.05755
+    },
+    {
+      "signature": "b96fe639a495467b5d55",
+      "video_sequence": 80,
+      "bg1": [
+        247,
+        198,
+        60
+      ],
+      "bg2": [
+        38,
+        180,
+        75
+      ],
+      "accent": [
+        26,
+        83,
+        232
+      ],
+      "novelty": 0.05848
     }
   ],
   "recent_profiles": [
-    {
-      "video_sequence": 30,
-      "layout": 1,
-      "headline": 1,
-      "palette_signature": "191dd5f609112d9cf7c7"
-    },
     {
       "video_sequence": 31,
       "layout": 2,
@@ -3297,15 +3327,21 @@
       "layout": 5,
       "headline": 3,
       "palette_signature": "f10e27a8d1015b5235e1"
+    },
+    {
+      "video_sequence": 80,
+      "layout": 0,
+      "headline": 3,
+      "palette_signature": "b96fe639a495467b5d55"
     }
   ],
-  "last_video_sequence": 79,
-  "total_unique_thumbnails": 83,
+  "last_video_sequence": 80,
+  "total_unique_thumbnails": 84,
   "audience_model": {
     "model": "audience-learning-v6",
     "version": 6,
     "learned_videos": 0,
-    "tracked_videos": 79,
+    "tracked_videos": 80,
     "feature_count": 0,
     "thumbnail_feature_count": 0,
     "global_reward_mean": 0.5,
